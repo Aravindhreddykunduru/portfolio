@@ -1,4 +1,4 @@
-# Aravindhreddy Kunduru — Cinematic 3D Data Engineering Portfolio
+# Aravindhreddy Kunduru — Cinematic 3D Data Engineering Portfolio 
 
 A single-page portfolio for **Aravindhreddy Kunduru, Data Engineer at Low Code Labs, Hyderabad, India**. It combines a real React hero, a cinematic AWS-cloud opening animation and one persistent WebGL world that the visitor flies through while scrolling.
 
